@@ -1,4 +1,4 @@
-# Problema:
+****# Problema:
 ¿Cómo podemos ofrecer a los padres alternativas que les permitan interactuar con sus hijos de tal forma que logren potenciar la relación entre ellos y sus habilidades, de modo que no lo vean como una tarea sino como una forma de jugar con sus padres?
 
 ## SPRINT 1:
