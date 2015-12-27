@@ -11,10 +11,10 @@ Mejorar la herramienta en cuanto a lo que a entretener al niño se refiere y la 
 **SIN DEFINIR: Hipótesis 4:** Creemos que añadiendo un motor de físicas Para hijos y padres resultará en entretenimiento adicional y lo sabremos según el tiempo que pasen utilizando la aplicación, específicamente las interacciones relacionadas con el motor de física.
 
 **Horas de trabajo individual:**
-Individual: Lunes, miércoles, viernes 2 horas.
+Individual: Lunes, miércoles, viernes 2.5 horas.
 
 **Horas de trabajo en grupo:**
-Grupal: Sábado 4 horas.
+Grupal: Sábado 5 horas.
 
 **Reunión con usuarios:**
 Martes.
