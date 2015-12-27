@@ -12,11 +12,15 @@ Mejorar la herramienta en cuanto a lo que a entretener al niño se refiere y la 
 
 **Horas de trabajo individual:**
 Individual: Lunes, miércoles, viernes 2 horas.
-**Horas de trabajo en grupo**
+
+**Horas de trabajo en grupo:**
 Grupal: Sábado 4 horas.
+
 **Reunión con usuarios:**
 Martes.
+
 **Standup meetings**
 5:00 - 5:30.
+
 **Testing de avances:**
 Sábados.
